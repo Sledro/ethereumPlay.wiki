@@ -6,3 +6,5 @@
 
 * Every single step in a smart contract is a transaction or a complex computation and would have a cost that is measured in “gas”. The price of this gas is paid by the requester in “Ether”. 
 
+* [Very good explanation of how "Gas" works.](https://ethereum.stackexchange.com/questions/3/what-is-meant-by-the-term-gas)
+
